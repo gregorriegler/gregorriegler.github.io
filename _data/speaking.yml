@@ -1,13 +1,3 @@
-- title: What Makes a Good Developer in the AI Era? (Interview by Ralf Klemmer)
-  date: 2026-11-15
-  display_date: November 2026
-  youtube_id: 8rjyJw5dcYg
-  body: >-
-    Ralf Klemmer and I talked about what makes a good developer in the AI era:
-    why speed can become a trap, why bad tests are worse than none, why
-    skepticism is an asset, and the
-    [complexity wall](/2026/04/12/the-complexity-wall.html).
-
 - title: Craft Still Matters @ DevFest Vienna 2026
   date: 2026-11-07
   youtube_id: AgU2lxyZm9o
@@ -28,6 +18,16 @@
   body: >-
     If agents write the code, who needs craft now? I gave this talk at
     [code.talks](https://codetalks.com/) in Hamburg.
+
+- title: What Makes a Good Developer in the AI Era? (Interview by Ralf Klemmer)
+  date: 2026-11-03
+  display_date: November 2026
+  youtube_id: 8rjyJw5dcYg
+  body: >-
+    Ralf Klemmer and I talked about what makes a good developer in the AI era:
+    why speed can become a trap, why bad tests are worse than none, why
+    skepticism is an asset, and the
+    [complexity wall](/2026/04/12/the-complexity-wall.html).
 
 - title: Craft Still Matters @ Craft Conference 2026
   date: 2026-06-04
